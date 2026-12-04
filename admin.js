@@ -1,6 +1,6 @@
 // ================= CONFIG =================
-const API_URL = "https://api.jsonbin.io/v3/b/6a119f136610dd3ae891d967";
-const API_KEY = "$2a$10$b7426vCN3qvmHEGqIaeofuk0b.FXiKdEHj3Nh3zapOGnat.kn3TaW";
+const API_URL = "https://api.jsonbin.io/v3/b/6afecbadffd5d16053ce2f9b/latest";
+const API_KEY = "$2a$10$TnNXqJojWhnDgjSONmWuhe10Eyb/30PaWpi4m8vgovDYIvdmsFiGa";
 
 let posts = [];
 
